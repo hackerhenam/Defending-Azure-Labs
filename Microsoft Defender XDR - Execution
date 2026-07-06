@@ -1,1 +1,12 @@
+The room presents a single Defender XDR incident: "A script with suspicious content was observed" on a host named vm-evil-xdr. 
+Investigation of the alert's process tree reveals a PowerShell download-cradle pattern — a classic fileless execution technique — used 
+to pull the offensive security toolkit WinPwn directly into memory from a public GitHub repository. The session originates from a remote device, 
+indicating the "attacker" was operating through an existing remote connection rather than sitting at the console.
 
+The room presents a single Defender XDR incident: "A script with suspicious content was observed" on a host named vm-evil-xdr. 
+Investigation of the alert's process tree reveals a PowerShell download-cradle pattern - a classic fileless execution technique - used to 
+pull the offensive security toolkit WinPwn directly into memory from a public GitHub repository. The session originates from a remote device, 
+indicating the "attacker" was operating through an existing remote connection rather than sitting at the console.
+
+The exercise reinforces a core SOC triage concept: alert severity and risk level are not the same measurement, and understanding 
+the difference is what separates a junior analyst running a checklist from one making a defensible escalation decision.
